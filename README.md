@@ -1,104 +1,53 @@
-# 🏦 Bank Transaction & Loan Analytics Dashboard
+<div align="center">
 
-## 📌 Project Overview
-This project presents a comprehensive **Banking Data Analytics solution** that analyzes customer transactions, loan performance, and financial trends.
+# Bank Analytics
 
-The project integrates **SQL, Power BI, Excel, and Tableau** to transform raw banking data into meaningful insights and interactive dashboards for business decision-making.
+### 39,717 loans, and what makes them go wrong.
 
----
+Loan and transaction analysis across SQL, Power BI, Tableau and Excel.
 
-## 🎯 Objectives
-- Analyze credit vs debit transaction trends  
-- Monitor loan performance and default risk  
-- Identify top customers and revenue contributors  
-- Evaluate branch-wise and region-wise performance  
-- Provide actionable insights for banking operations  
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge)
+![Tableau](https://img.shields.io/badge/Tableau-E97627?style=for-the-badge)
+![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge)
 
-## 📂 Excel Dashboard
-
-⚠️ Note: The Excel file exceeds GitHub's upload limit (25 MB), so it is hosted on Google Drive.
-
-📥 **Access the Excel Dashboard:** 
-
-👉 [Download Here]- https://docs.google.com/spreadsheets/d/1ceS2n7MiiE2GaiMUA9PHLJmxidU3Sgpk/edit?usp=drive_link&ouid=116904543109245576013&rtpof=true&sd=true
+</div>
 
 ---
 
-## 🛠 Tech Stack
-- **SQL (MySQL)** – Data extraction & transformation  
-- **Power BI** – Interactive dashboards & KPI tracking  
-- **Tableau** – Advanced data visualization  
-- **Excel** – Loan analytics dashboard  
-- **Data Visualization** – Charts, filters, slicers  
+<img src="https://github.com/user-attachments/assets/181ad5dc-5e9d-4814-9e16-b213b442b6cd" alt="Loan dashboard" width="100%">
 
----
+## What the data says
 
-## 🗂 Dataset
-The dataset contains:
-- Customer details  
-- Transaction records (credit/debit)  
-- Loan data (status, payments, defaults)  
-- Branch and regional information  
+- The loan file covers **39,717 loans** worth **$445.6 million**.
+- **5,627 loans (14.2%)** were charged off, meaning the lender did not expect to be repaid.
+- **32,950 loans (83.0%)** were fully paid.
 
-##📥 **Full Dataset**: 
-📄 Sample dataset included in repository  
+## The dashboards
 
----
+| Bank transactions | Tableau |
+|:---:|:---:|
+| <img src="https://github.com/user-attachments/assets/b51282c9-3c1d-4209-81d8-d7e728726b3e" alt="Bank transactions dashboard"> | <img src="https://github.com/user-attachments/assets/8946fd51-bda1-4f3f-ac2a-e05d7ed89c54" alt="Tableau dashboard, first page"> |
+| | <img src="https://github.com/user-attachments/assets/e8045980-9f13-459e-91d5-0d387f0d6c04" alt="Tableau dashboard, second page"> |
 
+## What's inside
 
-## 📈 Key Business Insights
+| File | Contents |
+|---|---|
+| `PR2 BANK.sql` | Transaction KPIs: credit, debit, balances and monthly activity |
+| `BankP2powerbi.pbix` | Power BI dashboard |
+| `Bank PR2 Tableau Project.twbx` | Tableau dashboard |
+| `PR2 BANKFinal project.pptx` | Presentation |
+| `DA-P1174-Bank analytics/` | Loan data |
 
-📌 High-value customers contribute major revenue  
-📌 Loan defaults are concentrated in specific segments  
-📌 Transaction volume varies seasonally  
-📌 Branch performance differs across regions  
-📌 Credit and debit flows are nearly balanced  
+The Excel dashboard is too large for GitHub, so it is on [Google Drive](https://docs.google.com/spreadsheets/d/1ceS2n7MiiE2GaiMUA9PHLJmxidU3Sgpk/edit).
 
+## Good to know
 
-## 🖼 Dashboard Previews
+The transaction file used by the SQL script (`DataforSQL1.csv`) is not included. To run the script, add your own copy and change the file path in the `LOAD DATA` line.
 
-### 📌 Loan Analytics Dashboard (Excel)
-<img width="1910" height="917" alt="Loan Dashboard" src="https://github.com/user-attachments/assets/181ad5dc-5e9d-4814-9e16-b213b442b6cd" />
+## Author
 
-### 📌 Bank Transaction Dashboard (Power BI)
-<img width="1915" height="791" alt="Bank Dashboard" src="https://github.com/user-attachments/assets/b51282c9-3c1d-4209-81d8-d7e728726b3e" />
+**Ranjith A R** · [GitHub](https://github.com/ranjith-nayak) · [LinkedIn](https://www.linkedin.com/in/ranjith-a-r) · [Portfolio](https://ranjith-a-r.vercel.app)
 
-### 📌 Tableau Dashboard
-<img width="1658" height="800" alt="Tableau Dashboard 1" src="https://github.com/user-attachments/assets/8946fd51-bda1-4f3f-ac2a-e05d7ed89c54" />
-
-<img width="1655" height="798" alt="Tableau Dashboard 2" src="https://github.com/user-attachments/assets/e8045980-9f13-459e-91d5-0d387f0d6c04" />
-
-
-## ⭐ Project Highlights
-
-✔ End-to-end analytics project  
-✔ SQL + Power BI + Tableau + Excel integration  
-✔ Real-world banking use case  
-✔ Interactive dashboards & KPIs  
-✔ Business-focused insights  
-
-
-## 📌 Future Enhancements
-
-- Machine Learning model for loan default prediction  
-- Real-time dashboard integration  
-- Advanced segmentation using clustering  
-
-
-## 👤 Author
-
-**Ranjith A R**  
-🔗 GitHub: https://github.com/ranjith-nayak  
-🔗 Gmail: 24ranjith2003@gmail.com  
-🔗 LinkedIn: www.linkedin.com/in/ranjith-a-r  
-
-
----
-
-This project was developed as part of an internship in the **Data Analytics** domain at **AI Variant**.
-
-Feel free to reach out — I would be happy to connect, collaborate, and share knowledge in the future!
-
----
-
-## 🙌 Thank You!
+Licensed under [Apache 2.0](LICENSE).
