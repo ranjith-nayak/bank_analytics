@@ -40,7 +40,7 @@ Loan and transaction analysis across SQL, Power BI, Tableau and Excel.
 | `PR2 BANKFinal project.pptx` | Presentation |
 | `DA-P1174-Bank analytics/` | Loan data |
 
-The Excel dashboard is too large for GitHub, so it is on [Google Drive](https://docs.google.com/spreadsheets/d/1ceS2n7MiiE2GaiMUA9PHLJmxidU3Sgpk/edit).
+The Excel dashboard was too large for GitHub and is not included.
 
 ## Good to know
 
